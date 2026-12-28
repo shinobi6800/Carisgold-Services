@@ -2,6 +2,7 @@ import type { Metadata, Viewport } from "next";
 import { DM_Sans, Playfair_Display } from "next/font/google";
 import "./globals.css";
 import "./brand.css";
+import "./toast.css";
 import { TooltipProvider } from "@/components/ui/tooltip";
 import { Toaster } from "@/components/ui/sonner";
 import { site } from "@/lib/site";
@@ -37,7 +38,7 @@ export default function RootLayout({
     <html lang="en" className={`${display.variable} ${body.variable}`}>
       <body className="min-h-screen antialiased">
         <TooltipProvider>{children}</TooltipProvider>
-        <Toaster richColors position="top-center" />
+        <Toaster />
       </body>
     </html>
   );
