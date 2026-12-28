@@ -1,0 +1,41 @@
+/* Sonner toasts in the CarisGold theme */
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"] {
+  font-family: var(--font-body), system-ui, sans-serif;
+  font-size: 14px;
+  gap: 12px;
+  padding: 14px 18px 14px 16px;
+  border-left-width: 5px;
+  border-left-color: var(--brand-magenta);
+  box-shadow: 0 14px 34px -10px rgba(36, 27, 30, 0.28);
+}
+
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"][data-type="error"] {
+  border-left-color: var(--destructive);
+}
+
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"][data-type="warning"] {
+  border-left-color: var(--brand-orange);
+}
+
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"][data-type="info"] {
+  border-left-color: var(--primary);
+}
+
+[data-sonner-toaster] [data-sonner-toast][data-styled="true"][data-type="loading"] {
+  border-left-color: var(--muted-foreground);
+}
+
+[data-sonner-toaster] [data-sonner-toast] [data-title] {
+  font-weight: 600;
+  color: var(--foreground);
+}
+
+[data-sonner-toaster] [data-sonner-toast] [data-description] {
+  color: var(--muted-foreground);
+}
+
+[data-sonner-toaster] [data-sonner-toast] [data-button] {
+  background: var(--primary);
+  color: var(--primary-foreground);
+  border-radius: 8px;
+}
